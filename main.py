@@ -1,6 +1,7 @@
 # Point it at a messy folder (Ex: Downloads) and it will organize files into subfolders based on file type
 # Apr 28, 2026
 # Joshua Lopez
+# Test
 
 import os
 import shutil
